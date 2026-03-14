@@ -116,7 +116,7 @@ OIBSIP/
 
 ## 👤 Author
 
-**Aditya Palve**
+**Suyash Palve**
 Python Developer Intern – Oasis Infobyte
 
 ---
